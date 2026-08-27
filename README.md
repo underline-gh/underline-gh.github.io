@@ -1,6 +1,5 @@
 # underline-gh.github.io
-This is a web or code about the user underline-gh.
-<!DOCTYPE html>
+<!DOCTYPE html> 
 <html>
 <head>
 	<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>
