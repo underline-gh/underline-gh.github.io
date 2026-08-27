@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>
+    	<meta charset='UTF-8'> 
+        	<style>
+            		body{
+                        			margin:0;
+                                    			height:100vh;
+                                                		 	display:flex;
+                                                            			position:relative
+                    }
+                    		.box{
+                                			position:absolute;
+                                            			top:200px;
+                                                        			left:300px
+                            }
+                            	</style>
+                                </head>
+
+                                <body>
+                                	<div  class='box' style='transform:scale(2.5)' >
+                                    		<p style='margin:0 0 10px 0;'>请输入信息:</p >
+                                            		<input type='text' id='myInput' placeholder='输入信息'>
+                                                           		<button onclick='react()'>开始</button>
+                                                                	</div>
+                                                                    	<q id='result'></q>
+                                                                        	<script>
+                                                                            		function react(){
+                                                                                        			var text = document.getElementById('myInput').value;
+                                                                                                    			Swal.fire({
+                                                                                                                    				title:'1',
+                                                                                                                                    				text:'你输入了'+text+',确定开始吗?',
+                                                                                                                                                    				icon:'question',
+                                                                                                                                                                    				confirmButtonText:'确定',
+                                                                                                                                                                                    				CancelButtonText:'取消'
+                                                                                                                }).then((result) => {		
+                                                                                                                    				if(result.isConfirmed){
+                                                                                                                                        					Swal.fire({		
+                                                                                                                                                                						title:'2',
+                                                                                                                                                                                        						text:'正在处理',
+                                                                                                                                                                                                                						icon:'info',
+                                                                                                                                                                                                                                        						confirmButtonText:'继续',
+                                                                                                                                                                                                                                                                						CancelButtonText:'取消'
+                                                                                                                                                            }).then(() => {
+                                                                                                                                                                						Swal.fire({
+                                                                                                                                                                                            							title:'3',
+                                                                                                                                                                                                                        							text:'网站监督员提醒您\n您输入了' + text +'\n设备已被同傍内角一百八大病毒入侵，现已无法关闭窗口。',
+                                                                                                                                                                                                                                                    							icon:'warning',
+                                                                                                                                                                                                                                                                                							showCloseButton:true,
+                                                                                                                                                                                                                                                                                                            							showConfirmButton:false
+                                                                                                                                                                                        }).then((result) => {
+                                                                                                                                                                                            							if (result.dismiss === Swal.DismissReason.close){
+                                                                                                                                                                                                                            								Swal.fire({
+                                                                                                                                                                                                                                                                									title:'4',
+                                                                                                                                                                                                                                                                                                    									text :'还想关掉？',
+                                                                                                                                                                                                                                                                                                                                        									icon:'info',
+                                                                                                                                                                                                                                                                                                                                                                            									showCloseButton:true,
+                                                                                                                                                                                                                                                                                                                                                                                                                									showConfirmButton:false
+                                                                                                                                                                                                                                                            }).then((result) => {
+                                                                                                                                                                                                                                                                									if (result.dismiss === Swal.DismissReason.close){
+                                                                                                                                                                                                                                                                                                        										Swal.fire({
+                                                                                                                                                                                                                                                                                                                                                    											title:'5',
+                                                                                                                                                                                                                                                                                                                                                                                                											text :'还想关掉？',
+                                                                                                                                                                                                                                                                                                                                                                                                                                            											icon:'info',
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        											showCloseButton:true,
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    											showConfirmButton:false
+                                                                                                                                                                                                                                                                                                                                                })
+                                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                            })
+
+                                                                                                                                                                                                                        }		
+                                                                                                                                                                                        })
+                                                                                                                                                            })
+                                                                                                                                    }
+                                                                                                                })
+                                                                                    }
+                                                                                    	</script>
+                                                                                        </body>
+                                                                                        </html>
+                                                                                                                                                                                                                                                                                                                                                })
+                                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                            })
+                                                                                                                                                                                                                                                            })
+                                                                                                                                                                                                                        }
+                                                                                                                                                                                        })
+                                                                                                                                                                                        })
+                                                                                                                                                            })
+                                                                                                                                                            })
+                                                                                                                                    }
+                                                                                                                })
+                                                                                                                })
+                                                                                    }
+                            }
+                    }
